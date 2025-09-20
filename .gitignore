@@ -1,0 +1,14 @@
+# Basic gitignore
+**/credentials
+**/tokens
+**/passwords
+**/.env
+**/secrets
+
+**/.cache/
+**/cache/
+**/*.log
+**/*.tmp
+
+**/history
+**/recent
